@@ -1,1 +1,1 @@
-HitLoop [GiovanniDw](https://github.com/GiovanniDw)
+[GiovanniDw](https://github.com/GiovanniDw) [wongsrila](https://github.com/wongsrila)
