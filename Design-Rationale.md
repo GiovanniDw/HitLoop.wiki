@@ -1,18 +1,12 @@
-### Design Rationale
-
-In de Design Rationale schrijf je de [debriefing](https://github.com/cmda-minor-web/meesterproef-2223/blob/main/Debriefing.md)(https://github.com/cmda-minor-web/meesterproef-2223/blob/main/Debriefing.md), de probleem-definitie, toon je de oplossing en schrijf je een uitleg van de code. De Design Rationale is een verantwoording van je ontwerp. Als je in een team werkt kun je de Design Rationale als team schrijven. (TIP: Doe dit dan in de project repo)
-
-[DeBriefing](https://www.notion.so/DeBriefing-b9c63814732848839c2508cb63ba508b?pvs=21)](https://www.notion.so/DeBriefing-b9c63814732848839c2508cb63ba508b?pvs=21) 
-
 ### 1. Contactgegevens
 
-De opdracht zal worden uitgevoerd voor het HvA-lectoraat Responsible IT, onder toezicht van Yuri Westplat, die bereikbaar is via **[y.westplat@hva.nl](mailto:y.westplat@hva.nl)](mailto:y.westplat@hva.nl)**. De opdracht start op 30 mei 2023 en loopt tot en met 29 juni 2023.
+De opdracht zal worden uitgevoerd voor het HvA-lectoraat Responsible IT, onder toezicht van Yuri Westplat. De opdracht start op 30 mei 2023 en loopt tot en met 29 juni 2023.
 
 **Responsible-IT**
 
 Yuri Westplat
 
-[y.westplat@hva.nl](mailto:y.westplat@hva.nl)](mailto:y.westplat@hva.nl)
+y.westplat@hva.nl
 
 **Datum** 
 
