@@ -70,6 +70,7 @@
 Data Cleaning & State Management
 
 - [x] #9
+- [ ] https://github.com/GiovanniDw/HitLoop/issues/9
 
 Pinia 
 
