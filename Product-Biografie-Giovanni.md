@@ -35,7 +35,6 @@ May 26, 2023 → June 2, 2023
 - Technical Research API data
 - 
 
-
 ### Process
 ### Iteraties
 ### Werkwijze
