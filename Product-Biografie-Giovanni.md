@@ -1,8 +1,6 @@
-
 ### **Product Biografie**
 
 > In de Product Biografie hou je per week bij wat je allemaal hebt gedaan. Je schrijft over het proces, de iteraties, de werkwijze en de planning. Ook schetsen, testen, voorbeeld code en inspiratie zijn deel van de Product Biografie. De Product Biografie is individueel, ook als je in een team werkt.
-
 
 - Process
 - Iteraties
@@ -18,27 +16,40 @@
 
 
 ## Week 1
+26 Mei → 2 Juni 2023
 
 
-May 26, 2023 → June 2, 2023 
 
+- Project Planning Setup - Notion
+  _ Debriefing
+- Figma Setup
 - Github Project Setup
     - Vue
     - Prettier
     - ESLint
     - ToneJS
     - Project Extensions
-- Notion Project Planning Setup
-- Debriefing
+
+
+
 - Requerements Per User Story
     - Task List
 - Technical Research API data
 - 
 
 ### Process
-### Iteraties
+![mindmap](mindmap.png)
+
 ### Werkwijze
+
+
+
 ### Planning
+**Voor volgende week:**
+- Nieuwe rij kunnen toevoegen en verwijderen
+- ook de sample wijzigen
+- experimenteren met de layout/visuals
+- Met Robbert bespreken over VueJS
 
 ### Schetsen
 ### Testen
@@ -47,12 +58,21 @@ May 26, 2023 → June 2, 2023
 
 
 
+### 1e Iteratie
+
 
 
 
 ## Week 2
 
 `June 5, 2023 → June 9, 2023`
+
+Data Cleaning & State Management
+
+- [x] #9
+
+Pinia 
+
 
 ### Process
 ### Iteraties
