@@ -69,6 +69,8 @@
 
 Data Cleaning & State Management
 
+https://github.com/GiovanniDw/HitLoop/blob/582534b77941a1c44c62c57c334c8fa0016ee8b8/src/stores/sequence.js#L15
+
 - [x] #9
 - [ ] https://github.com/GiovanniDw/HitLoop/issues/9
 
@@ -76,7 +78,7 @@ Pinia
 
 
 ### Process
-### Iteraties
+### Iteraties 
 ### Werkwijze
 ### Planning
 
