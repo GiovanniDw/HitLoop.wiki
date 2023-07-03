@@ -1,5 +1,4 @@
-### Design Rationale
-
+> ### Design Rationale
 - [Debriefing](./Debriefing)
 - [Folder Structure](./Design-Rationale#folder-structure)
 - [Samples API](./Design-Rationale#samples-api)
@@ -7,7 +6,7 @@
 - [Sequencer](./Design-Rationale#sequencer)
 - [Sequence item](./Design-Rationale#sequence-item)
 
-### Product Biografie
+> ### Product Biografie
 - [Giovanni](./Product-Biografie-Giovanni)
 - [First](./Product-Biografie-First)
 
