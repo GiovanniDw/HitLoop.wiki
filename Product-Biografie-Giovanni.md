@@ -22,13 +22,13 @@
 
 
 
-| Planning 2023                           | Maandag            | Dinsdag           | Woensdag                    | Donderdag                                     | Vrijdag    |
-| --------------------------------------- | ------------------ | ----------------- | --------------------------- | --------------------------------------------- | ---------- |
-| [Week 1](#week-1)     26 Mei → 2 Juni   | Tweede pinksterdag | 9:30 Kickoff @CMD | [Debriefing](Debriefing.md) |                                               | Iteratie 1 |
-| [Week 2](#week-2)   `5 Juni → 9 Juni`   | Standup & Checkup  |                   | Reviews                     | CSS Day                                       | Iteratie 2 |
-| [Week 3](#week-3)    12 Juni → 16 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews                                       | Iteratie 3 |
-| [Week 4](#week-4)    19 Juni → 23 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews                                       | Iteratie 4 |
-| [Week 5](#week-5)     26 Juni → 30 Juni | EXPO voorbereiden  |                   |                             | Final prototype presenteren aan opdrachtgever | EXPO       |
+| Planning 2023                           | Maandag            | Dinsdag           | Woensdag                    | Donderdag       | Vrijdag    |
+| --------------------------------------- | ------------------ | ----------------- | --------------------------- | --------------- | ---------- |
+| [Week 1](#week-1)     26 Mei → 2 Juni   | Tweede pinksterdag | 9:30 Kickoff @CMD | [Debriefing](Debriefing.md) |                 | Iteratie 1 |
+| [Week 2](#week-2)   `5 Juni → 9 Juni`   | Standup & Checkup  |                   | Reviews                     | CSS Day         | Iteratie 2 |
+| [Week 3](#week-3)    12 Juni → 16 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 3 |
+| [Week 4](#week-4)    19 Juni → 23 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 4 |
+| [Week 5](#week-5)     26 Juni → 30 Juni | EXPO voorbereiden  |                   |                             | Final prototype | EXPO       |
 
 ## Werkwijze
 
