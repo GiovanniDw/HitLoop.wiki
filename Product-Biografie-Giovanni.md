@@ -30,7 +30,7 @@
 
 ## Werkwijze
 
-- [`Notion`]([Notion – The all-in-one workspace for your notes, tasks, wikis, and databases.](https://giovannid.notion.site/MeesterProef-5e247ecaa73848ee8950ad67b2b3f977?pvs=4))
+- [`Notion`](https://giovannid.notion.site/MeesterProef-5e247ecaa73848ee8950ad67b2b3f977?pvs=4)
    - Project Management
    - 
    - Resource Sharing
