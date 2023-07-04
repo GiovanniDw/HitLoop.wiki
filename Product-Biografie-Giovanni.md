@@ -28,8 +28,6 @@
 | [Week 4](#week-4)<br/>    19 Juni → 23 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 4 |
 | [Week 5](#week-5)    <br/> 26 Juni → 30 Juni | EXPO voorbereiden  |                   |                             | Final prototype | EXPO       |
 
-
-
 ## Werkwijze
 
 - `Notion`   
@@ -51,9 +49,7 @@
 - Project Planning Setup - Notion
   
    - Calendar
-  
    - Board
-  
    - Documents
 
 - Figma Setup
@@ -76,6 +72,10 @@
 #### HitLoop Research
 
 **MindMap**
+
+
+
+![mindmap](./assets/MindMap.png)
 
 ![](assets/Product-Biografie-Giovanni/a0b1be718fb82acf00cc5c5c2c7ec612a61ebd47.png)
 

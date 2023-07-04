@@ -17,4 +17,4 @@ Hitloop is the assignment we got from a real client for the Meesterproef. The Me
   
    - [ ] 
 
-![Alt](https://repobeats.axiom.co/api/embed/42d4916cd09384141a0a9a84bf64acedbd1443c7.svg "Repobeats analytics image")
+<img title="Repobeats analytics image" src="https://repobeats.axiom.co/api/embed/42d4916cd09384141a0a9a84bf64acedbd1443c7.svg" alt="Alt" data-align="center" width="1299">
