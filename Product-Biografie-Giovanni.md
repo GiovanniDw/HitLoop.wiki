@@ -20,23 +20,23 @@
 
 ## Planning
 
-| Planning 2023                                | Maandag            | Dinsdag           | Woensdag                    | Donderdag       | Vrijdag    |
-| -------------------------------------------- | ------------------ | ----------------- | --------------------------- | --------------- | ---------- |
-| [Week 1](#week-1)     <br/>26 Mei → 2 Juni   | Tweede pinksterdag | 9:30 Kickoff @CMD | [Debriefing](Debriefing.md) |                 | Iteratie 1 |
-| [Week 2](#week-2)  <br/>`5 Juni → 9 Juni`    | Standup & Checkup  |                   | Reviews                     | CSS Day         | Iteratie 2 |
-| [Week 3](#week-3)    <br/>12 Juni → 16 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 3 |
-| [Week 4](#week-4)<br/>    19 Juni → 23 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 4 |
-| [Week 5](#week-5)    <br/> 26 Juni → 30 Juni | EXPO voorbereiden  |                   |                             | Final prototype | EXPO       |
+| Planning 2023                                 | Maandag            | Dinsdag           | Woensdag                    | Donderdag       | Vrijdag    |
+| --------------------------------------------- | ------------------ | ----------------- | --------------------------- | --------------- | ---------- |
+| [Week 1](#week-1)     <br/>`26 Mei → 2 Juni`  | Tweede pinksterdag | 9:30 Kickoff @CMD | [Debriefing](Debriefing.md) |                 | Iteratie 1 |
+| [Week 2](#week-2)  <br/>`5 Juni → 9 Juni`     | Standup & Checkup  |                   | Reviews                     | CSS Day         | Iteratie 2 |
+| [Week 3](#week-3)    <br/>`12 Juni → 16 Juni` | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 3 |
+| [Week 4](#week-4)<br/>`19 Juni → 23 Juni`     | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 4 |
+| [Week 5](#week-5)    <br/>`26 Juni → 30 Juni` | EXPO voorbereiden  |                   |                             | Final prototype | EXPO       |
 
 ## Werkwijze
 
-- `Notion`   
+- [`Notion`]([Notion – The all-in-one workspace for your notes, tasks, wikis, and databases.](https://giovannid.notion.site/MeesterProef-5e247ecaa73848ee8950ad67b2b3f977?pvs=4))
    - Project Management
-   - Documents S
+   - 
    - Resource Sharing
-- `Figma`
+- [`Figma`](https://www.figma.com/files/team/1109501840982451480)
    - Design Docs
-- `Github`
+- [`Github`](https://github.com/giovannidw/HitLoop/)
    - Version Control
    - Deployment
 
