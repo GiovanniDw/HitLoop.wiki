@@ -3,19 +3,12 @@
 > In de Product Biografie hou je per week bij wat je allemaal hebt gedaan. Je schrijft over het proces, de iteraties, de werkwijze en de planning. Ook schetsen, testen, voorbeeld code en inspiratie zijn deel van de Product Biografie. De Product Biografie is individueel, ook als je in een team werkt.
 
 - Process
-
 - Iteraties
-
 - Werkwijze
-
 - Planning
-
 - Schetsen
-
 - Testen
-
 - Voorbeeld Code
-
 - Inspiratie
 
 ## Planning
@@ -32,13 +25,14 @@
 
 - [`Notion`](https://giovannid.notion.site/MeesterProef-5e247ecaa73848ee8950ad67b2b3f977?pvs=4)
    - Project Management
-   - 
+      - View Project Issues
    - Resource Sharing
 - [`Figma`](https://www.figma.com/files/team/1109501840982451480)
    - Design Docs
 - [`Github`](https://github.com/giovannidw/HitLoop/)
    - Version Control
    - Deployment
+   - Create Project issues
 
 ## Week 1
 
