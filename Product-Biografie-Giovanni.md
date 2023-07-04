@@ -33,21 +33,13 @@
 ## Werkwijze
 
 - `Notion`   
-  
    - Project Management
-  
    - Documents S
-  
    - Resource Sharing
-
 - `Figma`
-  
    - Design Docs
-
 - `Github`
-  
    - Version Control
-  
    - Deployment
 
 ## Week 1
