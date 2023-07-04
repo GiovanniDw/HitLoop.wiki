@@ -11,6 +11,10 @@ Hitloop is the assignment we got from a real client for the Meesterproef. The Me
 
 - [x] Select Samples
 
-- [] 
+- [ ] Sequencer
+  
+   - [ ] Add Sequence
+  
+   - [ ] 
 
 ![Alt](https://repobeats.axiom.co/api/embed/42d4916cd09384141a0a9a84bf64acedbd1443c7.svg "Repobeats analytics image")

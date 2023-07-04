@@ -20,33 +20,15 @@
 
 ## Planning
 
+| Planning 2023                                | Maandag            | Dinsdag           | Woensdag                    | Donderdag       | Vrijdag    |
+| -------------------------------------------- | ------------------ | ----------------- | --------------------------- | --------------- | ---------- |
+| [Week 1](#week-1)     <br/>26 Mei → 2 Juni   | Tweede pinksterdag | 9:30 Kickoff @CMD | [Debriefing](Debriefing.md) |                 | Iteratie 1 |
+| [Week 2](#week-2)  <br/>`5 Juni → 9 Juni`    | Standup & Checkup  |                   | Reviews                     | CSS Day         | Iteratie 2 |
+| [Week 3](#week-3)    <br/>12 Juni → 16 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 3 |
+| [Week 4](#week-4)<br/>    19 Juni → 23 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 4 |
+| [Week 5](#week-5)    <br/> 26 Juni → 30 Juni | EXPO voorbereiden  |                   |                             | Final prototype | EXPO       |
 
 
-| Planning 2023                           | Maandag            | Dinsdag           | Woensdag                    | Donderdag       | Vrijdag    |
-| --------------------------------------- | ------------------ | ----------------- | --------------------------- | --------------- | ---------- |
-| [Week 1](#week-1)     26 Mei → 2 Juni   | Tweede pinksterdag | 9:30 Kickoff @CMD | [Debriefing](Debriefing.md) |                 | Iteratie 1 |
-| [Week 2](#week-2)   `5 Juni → 9 Juni`   | Standup & Checkup  |                   | Reviews                     | CSS Day         | Iteratie 2 |
-| [Week 3](#week-3)    12 Juni → 16 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 3 |
-| [Week 4](#week-4)    19 Juni → 23 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 4 |
-| [Week 5](#week-5)     26 Juni → 30 Juni | EXPO voorbereiden  |                   |                             | Final prototype | EXPO       |
-
-## Werkwijze
-
-19 Juni 23 Juni
-
-
-
-
-
-
-
-|     |     |     |     |     |     |
-| --- | --- | --- | --- | --- | --- |
-|     |     |     |     |     |     |
-|     |     |     |     |     |     |
-|     |     |     |     |     |     |
-|     |     |     |     |     |     |
-|     |     |     |     |     |     |
 
 ## Werkwijze
 
@@ -103,7 +85,7 @@
 
 **MindMap**
 
-<img src="mindmap.png" title="" alt="mindmap" data-align="center">
+![](assets/Product-Biografie-Giovanni/a0b1be718fb82acf00cc5c5c2c7ec612a61ebd47.png)
 
 ### Werkwijze
 
@@ -145,12 +127,6 @@ Pinia
 ## Week 4
 
 > June 19, 2023 → June 23, 2023 
-
-
-
-
-
-
 
 ## Week 5
 

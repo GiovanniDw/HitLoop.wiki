@@ -1,11 +1,8 @@
-
-
 - [Folder Structure](#folder-structure)
 - [Samples API](#samples-api)
 - [Data cleaning](#data-cleaning)
 - [Sequencer](#sequencer)
 - [Sequence item](#sequence-item)
-
 
 ## Folder Structure
 
@@ -411,7 +408,9 @@ export const createSequenceArraySteps = (count) => {
 // [false,false,false,false]
 ```
 
-If a
+The Reverb decay value  is a time value, so when its 0 ToneJS will give an error. 
+
+To fix this error the reverb wil only be connected to the sampler then the value is above 0.001, otherwise it will be disconnected. 
 
 ```jsx
 watch(
