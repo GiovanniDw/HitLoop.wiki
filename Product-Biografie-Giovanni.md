@@ -3,65 +3,128 @@
 > In de Product Biografie hou je per week bij wat je allemaal hebt gedaan. Je schrijft over het proces, de iteraties, de werkwijze en de planning. Ook schetsen, testen, voorbeeld code en inspiratie zijn deel van de Product Biografie. De Product Biografie is individueel, ook als je in een team werkt.
 
 - Process
+
 - Iteraties
+
 - Werkwijze
+
 - Planning
-  
 
 - Schetsen
+
 - Testen
+
 - Voorbeeld Code
+
 - Inspiratie
 
+## Planning
 
+
+
+| Planning 2023                           | Maandag            | Dinsdag           | Woensdag                    | Donderdag                                     | Vrijdag    |
+| --------------------------------------- | ------------------ | ----------------- | --------------------------- | --------------------------------------------- | ---------- |
+| [Week 1](#week-1)     26 Mei → 2 Juni   | Tweede pinksterdag | 9:30 Kickoff @CMD | [Debriefing](Debriefing.md) |                                               | Iteratie 1 |
+| [Week 2](#week-2)   `5 Juni → 9 Juni`   | Standup & Checkup  |                   | Reviews                     | CSS Day                                       | Iteratie 2 |
+| [Week 3](#week-3)    12 Juni → 16 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews                                       | Iteratie 3 |
+| [Week 4](#week-4)    19 Juni → 23 Juni  | Standup & Checkup  |                   | Reviews                     | Reviews                                       | Iteratie 4 |
+| [Week 5](#week-5)     26 Juni → 30 Juni | EXPO voorbereiden  |                   |                             | Final prototype presenteren aan opdrachtgever | EXPO       |
+
+## Werkwijze
+
+19 Juni 23 Juni
+
+
+
+
+
+
+
+|     |     |     |     |     |     |
+| --- | --- | --- | --- | --- | --- |
+|     |     |     |     |     |     |
+|     |     |     |     |     |     |
+|     |     |     |     |     |     |
+|     |     |     |     |     |     |
+|     |     |     |     |     |     |
+
+## Werkwijze
+
+- `Notion`   
+  
+   - Project Management
+  
+   - Documents S
+  
+   - Resource Sharing
+
+- `Figma`
+  
+   - Design Docs
+
+- `Github`
+  
+   - Version Control
+  
+   - Deployment
 
 ## Week 1
+
 26 Mei → 2 Juni 2023
 
-
+### Project
 
 - Project Planning Setup - Notion
-  _ Debriefing
+  
+   - Calendar
+  
+   - Board
+  
+   - Documents
+
 - Figma Setup
+
 - Github Project Setup
-    - Vue
-    - Prettier
-    - ESLint
-    - ToneJS
-    - Project Extensions
-
-
+  
+   - Vue
+   - Prettier
+   - ESLint
+   - Project Extensions
 
 - Requerements Per User Story
-    - Task List
-- Technical Research API data
-- 
+  
+   - Task List
+
+- _ Debriefing
 
 ### Process
-![mindmap](mindmap.png)
+
+#### HitLoop Research
+
+**MindMap**
+
+<img src="mindmap.png" title="" alt="mindmap" data-align="center">
 
 ### Werkwijze
 
-
-
 ### Planning
+
 **Voor volgende week:**
+
 - Nieuwe rij kunnen toevoegen en verwijderen
 - ook de sample wijzigen
 - experimenteren met de layout/visuals
 - Met Robbert bespreken over VueJS
 
 ### Schetsen
+
 ### Testen
+
 ### Voorbeeld Code
+
 ### Inspiratie
 
-
-
 ### 1e Iteratie
-
-
-
 
 ## Week 2
 
@@ -69,67 +132,30 @@
 
 Data Cleaning & State Management
 
-https://github.com/GiovanniDw/HitLoop/blob/582534b77941a1c44c62c57c334c8fa0016ee8b8/src/stores/sequence.js#L15
-
-- [x] #9
-- [ ] https://github.com/GiovanniDw/HitLoop/issues/9
-
 Pinia 
-
-
-### Process
-### Iteraties 
-### Werkwijze
-### Planning
-
-### Schetsen
-### Testen
-### Voorbeeld Code
-### Inspiratie
-
 
 ## Week 3
 
 `June 12, 2023 → June 16, 2023`
 
-### Process
-### Iteraties
-### Werkwijze
-### Planning
+12 Juni - 16 Juni
 
-### Schetsen
-### Testen
-### Voorbeeld Code
-### Inspiratie
-
+### 
 
 ## Week 4
-> June 19, 2023 → June 23, 2023 
-### Process
-### Iteraties
-### Werkwijze
-### Planning
 
-### Schetsen
-### Testen
-### Voorbeeld Code
-### Inspiratie
+> June 19, 2023 → June 23, 2023 
+
+
+
+
+
 
 
 ## Week 5
 
 > `June 26, 2023 → June 30, 2023`
 
-  
+![Untitled](assets/5896ff4596613b508315ddc56075e27ae317adb7.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cb0385bd-7760-4cf6-b20a-93ab87fa4b4d/Untitled.png)
-
-### Process
-### Iteraties
-### Werkwijze
-### Planning
-
-### Schetsen
-### Testen
-### Voorbeeld Code
-### Inspiratie
+### 
