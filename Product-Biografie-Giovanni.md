@@ -17,10 +17,14 @@
   - [State Management](#state-management)
 - [Week 3](#week-3)
   - [Deze Week](#deze-week)
+  - [Logo Design](#logo-design)
   - [Code Splitting](#code-splitting)
 - [Week 4](#week-4)
-    - [T](#t)
+  - [This Week](#this-week)
+    - [Add \& Remove A sequence.](#add--remove-a-sequence)
 - [Week 5](#week-5)
+  - [This Week](#this-week-1)
+  - [How I Fixed the Sample Loading.](#how-i-fixed-the-sample-loading)
 
 ## Planning
 
@@ -332,6 +336,9 @@ in VueJS without state management
 - [x] 1st Logo Design
 - [x] Code Splitting to Components
 
+### Logo Design
+
+![Logo](./assets/LogoDesign.png)
 
 ### Code Splitting
 
@@ -419,10 +426,119 @@ to [HitloopSequencer V3](https://github.com/GiovanniDw/HitLoop/blob/main/src/com
 
 
 ## Week 4
+`19 Juni → 23 Juni`
+### This Week
 
-#### T
+- [x] Generated Logo Assets
+- [x] Add Web App Manifest
+- [x] Reverb on Global Sequencer
+- [x] Clicking Play now resumes instead of start over.
+- [x] Remove/Add A sequence
 
+#### Add & Remove A sequence. 
 
+the data used for the sequences is now a variable `sequenceData` in the pinia State.
+
+`sequenceData` is an array of objects:
+```json
+// sequenceData
+[
+  {
+    "id": 0,
+    "sampleId": 31,
+    "sampleDataId": 0,
+    "sample": "A3",
+    "steps": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "url": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav",
+    "color": "red",
+    "volume": 0,
+    "type": "Crash",
+    "blob": "blob:http://localhost:3000/355d6da5-04c3-49c4-85b2-9157566eb309",
+    "note": "G7",
+    "sampleName": "IJ-pont-varen",
+    "reverb": 0
+  },
+  {
+    "id": 2,
+    "sampleId": 31,
+    "sampleDataId": 0,
+    "sample": "C3",
+    "steps": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "url": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav",
+    "color": "green",
+    "volume": 0,
+    "type": "Crash",
+    "blob": null,
+    "note": "G7",
+    "sampleName": "IJ pont varen",
+    "reverb": 0
+  }
+]
+
+```
+
+the pinia state exports the functions to add and remove a sequence, these functions can now be user everywhere they are imported.
+
+`addSequence()` adds a sequence to the `sequenceData` array with all the data it needs.
+```js
+const addSequence = () => {
+    const uniqueNote = availableNotes.value[sequenceData.value.length % availableNotes.value.length]
+    if (sequenceData.value.length === availableNotes.value.length) {
+      // All available notes are used, disable the function or handle the case as needed
+      return
+    }
+    // if (!sequenceData.value) return
+
+    let currentMaxId = sequenceData.value.reduce((maxId, item) => {
+      return item.id > maxId ? item.id : maxId
+    }, 0)
+    const newId = currentMaxId + 1
+    let all = sequenceData.value.length
+    console.log(all)
+    let thisSample = availableNotes.value[all]
+    let thisColor = availableColors.value[all]
+    const i = Math.round(Math.random() * sequenceData.value.length)
+
+    // activeNotes.value.push(thisSample)
+    let newSequenceData = {
+      id: sequenceID++,
+      sampleId: 31,
+      sampleDataId: 0,
+      sample: uniqueNote,
+      steps: createSequenceArraySteps(columns.value),
+      url: getSampleUrl(apiBaseURL, samplePack.value, sampleData.value[0].file),
+      color: thisColor,
+      volume: 0,
+      type: 'Crash',
+      blob: null,
+      note: 'G7',
+      sampleName: 'IJ pont varen',
+      reverb: 0
+    }
+    return sequenceData.value.splice(sequenceID, 0, newSequenceData)
+  }
+```
+
+`removeSequence(id)` removes a sequence with the given `id` from the `sequenceData` array. This function is uses in every [`SequenceItem.vue`](https://github.com/GiovanniDw/HitLoop/blob/4fa69fc9ca85c92b9eca50e28202534577a6fde1/src/components/SequenceItem.vue). This component gets the prop `id` from the `sequenceData` loop in [`Sequencer.vue`](https://github.com/GiovanniDw/HitLoop/blob/bbd9c71853310b6dbf0aae14afbed839ce03f41d/src/components/Sequencer.vue). This is why the correct item will be deleted from the list.
+
+```js
+const removeSequence = (id, e) => {
+    const index = sequenceData.value.findIndex((item) => item.id === id)
+    if (index !== -1) {
+      sequenceData.value.splice(index, 1)
+    }
+  }
+```
 
 > June 19, 2023 → June 23, 2023 
 
@@ -430,6 +546,47 @@ to [HitloopSequencer V3](https://github.com/GiovanniDw/HitLoop/blob/main/src/com
 
 > `June 26, 2023 → June 30, 2023`
 
+### This Week
+
+- [x] Fixed samples loading. 
+- [x] Move Sequencer & Samplers into components to have individual effects
+  - [x] Reverb
+  - [x] Volume
+- [x] Add Web App Manifest
+- [x] Put Effects input in the Modal [@wongsrila](https://github.com/wongsrila) created
+- [x] Randomize Sequence
+
+### How I Fixed the Sample Loading.
+
+The Tone.Sampler uses a objects that maps a Note to a URL.  
+At first I created a new SampleObject when the user selects another sample. I fixed the loading times by adding a Midi Note Value to each Sample that is fetched. And used this value to create a SampleObject with all the samples instead of mapping a note to a sample URL each time the user selects another sample. Instead of using the same note value for the 1st, 2nd, 3rd,.... 
+
+Before this loading fix the note `A3` was always connects to the value of the first row in a Sequence.  
+Like in this example:
+```json
+{
+  "A3": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav",
+  "B3": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav",
+  "C3": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav"
+}
+```
+
+By giving each URL their own Midi Number up front like so:
+
+```json
+{
+  ...
+  "41": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_2_Tramhalte_Amsterdam.wav",
+  "49": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_4_Tramhalte_Amsterdam.wav",
+  "50": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_5_Tramhalte_Amsterdam.wav"
+  ...
+}
+
+```
+
+Before the fix, the first Sequence row always played the note `A3`, even when a different Sample was selected. 
+
+Now when a different sample is selected by the user only the Midi Number that will be played is changed. Because of this method all the samples are already loaded resulting in much better performance. 
 
 
 [Reflectie](./Reflectie-Giovanni)
