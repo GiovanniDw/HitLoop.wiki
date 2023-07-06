@@ -1,4 +1,4 @@
-### **Product Biografie**
+### Product Biografie
 
 > In de Product Biografie hou je per week bij wat je allemaal hebt gedaan. Je schrijft over het proces, de iteraties, de werkwijze en de planning. Ook schetsen, testen, voorbeeld code en inspiratie zijn deel van de Product Biografie. De Product Biografie is individueel, ook als je in een team werkt.
 
@@ -87,11 +87,38 @@ module.exports = {
 
 ![mindmap](./assets/MindMap.png)
 
-## Data Cleaning
+Hardcoded Sequencer
 
-APi endpoint:`https://api-hitloop.responsible-it.nl/`  
 
-Results:
+
+
+
+
+
+### Planning
+
+**Voor volgende week:**
+
+- Nieuwe rij kunnen toevoegen en verwijderen
+- ook de sample wijzigen
+- experimenteren met de layout/visuals
+- Met Robbert bespreken over VueJS
+
+### 1e Iteratie
+
+## Week 2
+
+`June 5, 2023 → June 9, 2023` 
+
+### Data Cleaning
+
+Base URL: `https://api-hitloop.responsible-it.nl/`
+
+Sample List URL: `https://api-hitloop.responsible-it.nl/samples_test_list?sample_pack=b`
+
+Sample File URL: `https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=fileName.wav`
+
+Sample List URL response
 
 ```js
 {
@@ -125,7 +152,9 @@ Results:
 }
 ```
 
-`https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav` 
+`https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav`
+
+https://api-hitloop.responsible-it.nl/samples_test_list?sample_pack=b
 
 ```js
 const sampleData = await getSampleData(apiBaseURL, samplePack.value)
@@ -216,30 +245,30 @@ export const createSampleObjectList = async (sampleData, url) => {
 }
 ```
 
-### Planning
+### State Management
 
-**Voor volgende week:**
+Because most logic was used in more than one component. and multiple components where dependent on the same state. we decided it was a good idea to implement state management.
 
-- Nieuwe rij kunnen toevoegen en verwijderen
-- ook de sample wijzigen
-- experimenteren met de layout/visuals
-- Met Robbert bespreken over VueJS
+In the vueJS docs pinia was recomended because of how it is integrated with the vuejs composition API.
 
-### 1e Iteratie
+The only thing i had to get used to is not directly modify a state in a component, but write a function in the pinia state that modifies this state.
 
-## Week 2
+To toggle a step in a sequence for example.
 
-`June 5, 2023 → June 9, 2023`
-
-Pinia 
+in VueJS without state management
 
 ## Week 3
 
 `June 12, 2023 → June 16, 2023`
 
-12 Juni - 16 Juni
+#### Deze Week
 
-### 
+- experimenteren met de circles
+- in elkaar, dunne lijn met rondje etc
+- maak meerdere versies en kies de leukste uit voor volgende week.
+- zelf midi maken laten genereren eventueel ook bewerken.
+- data opslaan met structuur die ook geladen kan worden.
+- geluid visualisatie experimenteren.
 
 ## Week 4
 
@@ -249,34 +278,6 @@ Pinia
 
 > `June 26, 2023 → June 30, 2023`
 
-### 
 
-## Contributing
 
-Contributions to HitLoop are welcome! If you want to suggest improvements, report issues, or add new features, please follow these steps:
-
-1. Fork the repository.
-
-2. Create a new branch with a meaningful name.
-   
-   bashCopy code
-   
-   `git checkout -b my-feature`
-
-3. Make the desired changes to the code.
-
-4. Commit your changes with clear commit messages.
-   
-   bashCopy code
-   
-   `git commit -m "Add my feature"`
-
-5. Push your branch to your forked repository.
-   
-   bashCopy code
-   
-   `git push origin my-feature`
-
-6. Open a pull request on the original repository and describe your proposed changes.
-
-We appreciate all contributions to the project!
+[Reflectie](./Reflectie-Giovanni)
