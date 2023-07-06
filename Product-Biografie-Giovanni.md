@@ -4,32 +4,32 @@
 
 - [Planning](#planning)
 - [Werkwijze](#werkwijze)
-  - [Setup](#setup)
-  - [Code Style Guidelines](#code-style-guidelines)
-    - [Prettier](#prettier)
-    - [ESLint](#eslint)
+   - [Setup](#setup)
+   - [Code Style Guidelines](#code-style-guidelines)
+      - [Prettier](#prettier)
+      - [ESLint](#eslint)
 - [Week 1](#week-1)
-  - [Research](#research)
-  - [Planning](#planning-1)
-  - [1e Iteratie](#1e-iteratie)
+   - [Research](#research)
+   - [Planning](#planning-1)
+   - [1e Iteratie](#1e-iteratie)
 - [Week 2](#week-2)
-  - [Data Cleaning](#data-cleaning)
-  - [State Management](#state-management)
+   - [Data Cleaning](#data-cleaning)
+   - [State Management](#state-management)
 - [Week 3](#week-3)
-  - [Deze Week](#deze-week)
-  - [Logo Design](#logo-design)
-  - [Code Splitting](#code-splitting)
+   - [Deze Week](#deze-week)
+   - [Logo Design](#logo-design)
+   - [Code Splitting](#code-splitting)
 - [Week 4](#week-4)
-  - [This Week](#this-week)
-    - [Add \& Remove A sequence.](#add--remove-a-sequence)
+   - [This Week](#this-week)
+      - [Add \& Remove A sequence.](#add--remove-a-sequence)
 - [Week 5](#week-5)
-  - [This Week](#this-week-1)
-  - [How I Fixed the Sample Loading.](#how-i-fixed-the-sample-loading)
+   - [This Week](#this-week-1)
+   - [How I Fixed the Sample Loading.](#how-i-fixed-the-sample-loading)
 
 ## Planning
 
 | Planning 2023                                 | Maandag            | Dinsdag           | Woensdag                    | Donderdag       | Vrijdag    |
-|-----------------------------------------------|--------------------|-------------------|-----------------------------|-----------------|------------|
+| --------------------------------------------- | ------------------ | ----------------- | --------------------------- | --------------- | ---------- |
 | [Week 1](#week-1)     <br/>`26 Mei → 2 Juni`  | Tweede pinksterdag | 9:30 Kickoff @CMD | [Debriefing](Debriefing.md) |                 | Iteratie 1 |
 | [Week 2](#week-2)  <br/>`5 Juni → 9 Juni`     | Standup & Checkup  |                   | Reviews                     | CSS Day         | Iteratie 2 |
 | [Week 3](#week-3)    <br/>`12 Juni → 16 Juni` | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 3 |
@@ -104,8 +104,6 @@ module.exports = {
 
 Hardcoded Sequencer
 
-
-
 ### Planning
 
 **Voor volgende week:**
@@ -130,7 +128,6 @@ Base URL: `https://api-hitloop.responsible-it.nl/`
 Sample List URL: `https://api-hitloop.responsible-it.nl/samples_test_list?sample_pack=b`
 
 Sample File URL: `https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=fileName.wav`
-
 
 The Function that gets the sample data:
 
@@ -181,27 +178,25 @@ The `createSampleObjectList()` function creates new Object for each item in the 
 How `createSampleObjectList()` basicaly works is:
 
 1. Input String  
-`"crash_1_0_IJ-pont_varen.wav"` 
+   `"crash_1_0_IJ-pont_varen.wav"` 
 
 2. Check String Values:  
-  `crash`: Type  
-  `1_0`: Version  
-  `IJ-pont_varen`: Name  
-  `IJ-pont_varen.wav`: File Name  
- 
+   `crash`: Type  
+   `1_0`: Version  
+   `IJ-pont_varen`: Name  
+   `IJ-pont_varen.wav`: File Name  
+
 3. Create Object:  
-    ```json
-    {
-      "name": "IJ-pont-varen",
-      "type": "Crash",
-      "version": "1.0",
-      "file": "crash_1_0_IJ-pont_varen.wav",
-      "url": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav",
-    }
-    ```
-
-
-
+   
+   ```json
+   {
+     "name": "IJ-pont-varen",
+     "type": "Crash",
+     "version": "1.0",
+     "file": "crash_1_0_IJ-pont_varen.wav",
+     "url": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav",
+   }
+   ```
 
 `getSampleData()`
 
@@ -288,11 +283,10 @@ export const createSampleObjectList = async (sampleData, url) => {
     .filter((obj) => obj !== null)
   return sampleObjectList
 }
-```  
-
-
+```
 
 The Function `createSampleObjectList()` was improved little by little, and this is the final versions response:
+
 ```json
 {
   "id": 0,
@@ -305,9 +299,7 @@ The Function `createSampleObjectList()` was improved little by little, and this 
   "note": "G7",
   "blob": "blob:http://localhost:3000/f9fe04a6-087f-441d-bbfd-0ee0d3eff25c"
 }
-
 ```
-
 
 ### State Management
 
@@ -343,6 +335,7 @@ in VueJS without state management
 ### Code Splitting
 
 From [HitloopSequencer V2](https://github.com/GiovanniDw/HitLoop/blob/main/src/components/Versions/HitLoopSequencerV/HitloopSequencerV2.vue):
+
 ```vue
 <template>
   <div id="sequencer">
@@ -423,10 +416,10 @@ to [HitloopSequencer V3](https://github.com/GiovanniDw/HitLoop/blob/main/src/com
 </template>
 ```
 
-
-
 ## Week 4
+
 `19 Juni → 23 Juni`
+
 ### This Week
 
 - [x] Generated Logo Assets
@@ -435,11 +428,12 @@ to [HitloopSequencer V3](https://github.com/GiovanniDw/HitLoop/blob/main/src/com
 - [x] Clicking Play now resumes instead of start over.
 - [x] Remove/Add A sequence
 
-#### Add & Remove A sequence. 
+#### Add & Remove A sequence.
 
 the data used for the sequences is now a variable `sequenceData` in the pinia State.
 
 `sequenceData` is an array of objects:
+
 ```json
 // sequenceData
 [
@@ -484,12 +478,12 @@ the data used for the sequences is now a variable `sequenceData` in the pinia St
     "reverb": 0
   }
 ]
-
 ```
 
 the pinia state exports the functions to add and remove a sequence, these functions can now be user everywhere they are imported.
 
 `addSequence()` adds a sequence to the `sequenceData` array with all the data it needs.
+
 ```js
 const addSequence = () => {
     const uniqueNote = availableNotes.value[sequenceData.value.length % availableNotes.value.length]
@@ -550,8 +544,8 @@ const removeSequence = (id, e) => {
 
 - [x] Fixed samples loading. 
 - [x] Move Sequencer & Samplers into components to have individual effects
-  - [x] Reverb
-  - [x] Volume
+   - [x] Reverb
+   - [x] Volume
 - [x] Add Web App Manifest
 - [x] Put Effects input in the Modal [@wongsrila](https://github.com/wongsrila) created
 - [x] Randomize Sequence
@@ -563,6 +557,7 @@ At first I created a new SampleObject when the user selects another sample. I fi
 
 Before this loading fix the note `A3` was always connects to the value of the first row in a Sequence.  
 Like in this example:
+
 ```json
 {
   "A3": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav",
@@ -581,12 +576,10 @@ By giving each URL their own Midi Number up front like so:
   "50": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_5_Tramhalte_Amsterdam.wav"
   ...
 }
-
 ```
 
 Before the fix, the first Sequence row always played the note `A3`, even when a different Sample was selected. 
 
 Now when a different sample is selected by the user only the Midi Number that will be played is changed. Because of this method all the samples are already loaded resulting in much better performance. 
-
 
 [Reflectie](./Reflectie-Giovanni)
