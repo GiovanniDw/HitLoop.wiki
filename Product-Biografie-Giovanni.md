@@ -2,19 +2,30 @@
 
 > In de Product Biografie hou je per week bij wat je allemaal hebt gedaan. Je schrijft over het proces, de iteraties, de werkwijze en de planning. Ook schetsen, testen, voorbeeld code en inspiratie zijn deel van de Product Biografie. De Product Biografie is individueel, ook als je in een team werkt.
 
-- Process
-- Iteraties
-- Werkwijze
-- Planning
-- Schetsen
-- Testen
-- Voorbeeld Code
-- Inspiratie
+- [Planning](#planning)
+- [Werkwijze](#werkwijze)
+  - [Setup](#setup)
+  - [Code Style Guidelines](#code-style-guidelines)
+    - [Prettier](#prettier)
+    - [ESLint](#eslint)
+- [Week 1](#week-1)
+  - [Research](#research)
+  - [Planning](#planning-1)
+  - [1e Iteratie](#1e-iteratie)
+- [Week 2](#week-2)
+  - [Data Cleaning](#data-cleaning)
+  - [State Management](#state-management)
+- [Week 3](#week-3)
+  - [Deze Week](#deze-week)
+  - [Code Splitting](#code-splitting)
+- [Week 4](#week-4)
+    - [T](#t)
+- [Week 5](#week-5)
 
 ## Planning
 
 | Planning 2023                                 | Maandag            | Dinsdag           | Woensdag                    | Donderdag       | Vrijdag    |
-| --------------------------------------------- | ------------------ | ----------------- | --------------------------- | --------------- | ---------- |
+|-----------------------------------------------|--------------------|-------------------|-----------------------------|-----------------|------------|
 | [Week 1](#week-1)     <br/>`26 Mei → 2 Juni`  | Tweede pinksterdag | 9:30 Kickoff @CMD | [Debriefing](Debriefing.md) |                 | Iteratie 1 |
 | [Week 2](#week-2)  <br/>`5 Juni → 9 Juni`     | Standup & Checkup  |                   | Reviews                     | CSS Day         | Iteratie 2 |
 | [Week 3](#week-3)    <br/>`12 Juni → 16 Juni` | Standup & Checkup  |                   | Reviews                     | Reviews         | Iteratie 3 |
@@ -91,10 +102,6 @@ Hardcoded Sequencer
 
 
 
-
-
-
-
 ### Planning
 
 **Voor volgende week:**
@@ -112,13 +119,22 @@ Hardcoded Sequencer
 
 ### Data Cleaning
 
+During the first meeting with the client we received the data we had to use. 
+
 Base URL: `https://api-hitloop.responsible-it.nl/`
 
 Sample List URL: `https://api-hitloop.responsible-it.nl/samples_test_list?sample_pack=b`
 
 Sample File URL: `https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=fileName.wav`
 
-Sample List URL response
+
+The Function that gets the sample data:
+
+```js
+const sampleData = await getSampleData(apiBaseURL, samplePack.value)
+```
+
+The Responce `getSampleData()` returns.
 
 ```js
 {
@@ -152,13 +168,38 @@ Sample List URL response
 }
 ```
 
-`https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav`
+We didn't want to show the filename url in the client side when selecting a sample. So we decided to create an object for each item in the array. I Picked up this task, and did the following.
 
-https://api-hitloop.responsible-it.nl/samples_test_list?sample_pack=b
+I added the `createSampleObjectList()` function inside the  `getSampleData()` function.
 
-```js
-const sampleData = await getSampleData(apiBaseURL, samplePack.value)
-```
+The `createSampleObjectList()` function creates new Object for each item in the files array.
+
+How `createSampleObjectList()` basicaly works is:
+
+1. Input String  
+`"crash_1_0_IJ-pont_varen.wav"` 
+
+2. Check String Values:  
+  `crash`: Type  
+  `1_0`: Version  
+  `IJ-pont_varen`: Name  
+  `IJ-pont_varen.wav`: File Name  
+ 
+3. Create Object:  
+    ```json
+    {
+      "name": "IJ-pont-varen",
+      "type": "Crash",
+      "version": "1.0",
+      "file": "crash_1_0_IJ-pont_varen.wav",
+      "url": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav",
+    }
+    ```
+
+
+
+
+`getSampleData()`
 
 ```js
 export const getSampleData = async (BASE_URL, samplePack, file) => {
@@ -243,7 +284,26 @@ export const createSampleObjectList = async (sampleData, url) => {
     .filter((obj) => obj !== null)
   return sampleObjectList
 }
+```  
+
+
+
+The Function `createSampleObjectList()` was improved little by little, and this is the final versions response:
+```json
+{
+  "id": 0,
+  "name": "IJ-pont-varen",
+  "type": "Crash",
+  "version": "1.0",
+  "file": "crash_1_0_IJ-pont_varen.wav",
+  "url": "https://api-hitloop.responsible-it.nl/test_samples?sample_pack=b&file=crash_1_0_IJ-pont_varen.wav",
+  "sampleId": 31,
+  "note": "G7",
+  "blob": "blob:http://localhost:3000/f9fe04a6-087f-441d-bbfd-0ee0d3eff25c"
+}
+
 ```
+
 
 ### State Management
 
@@ -261,16 +321,108 @@ in VueJS without state management
 
 `June 12, 2023 → June 16, 2023`
 
-#### Deze Week
+### Deze Week
 
-- experimenteren met de circles
-- in elkaar, dunne lijn met rondje etc
-- maak meerdere versies en kies de leukste uit voor volgende week.
-- zelf midi maken laten genereren eventueel ook bewerken.
-- data opslaan met structuur die ook geladen kan worden.
-- geluid visualisatie experimenteren.
+- [x] experimenteren met de circles
+- [x] in elkaar, dunne lijn met rondje etc
+- [x] maak meerdere versies en kies de leukste uit voor volgende week.
+- [x] zelf sequence maken laten genereren eventueel ook bewerken.
+- [x] data opslaan met structuur die ook geladen kan worden.
+- [x] geluid visualisatie experimenteren.
+- [x] 1st Logo Design
+- [x] Code Splitting to Components
+
+
+### Code Splitting
+
+From [HitloopSequencer V2](https://github.com/GiovanniDw/HitLoop/blob/main/src/components/Versions/HitLoopSequencerV/HitloopSequencerV2.vue):
+```vue
+<template>
+  <div id="sequencer">
+    <div v-for="(row, index) in sequenceData" class="row" :key="index">
+      <select v-model="row.url" :id="index">
+        <option v-for="sample in sampleList" :key="sample" :value="BaseURL + sample">
+          {{ sample }}
+        </option>
+      </select>
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <line
+          v-for="(step, stepIndex) in row.steps"
+          :key="stepIndex"
+          :x1="100 + 80 * Math.cos((2 * Math.PI * stepIndex) / columns - Math.PI / 2)"
+          :y1="100 + 80 * Math.sin((2 * Math.PI * stepIndex) / columns - Math.PI / 2)"
+          :x2="100 + 90 * Math.cos((2 * Math.PI * stepIndex) / columns - Math.PI / 2)"
+          :y2="100 + 90 * Math.sin((2 * Math.PI * stepIndex) / columns - Math.PI / 2)"
+          :class="{ active: step, highlighted: stepIndex === highlighted }"
+          @click="toggleStep(row, stepIndex)"
+          stroke-width="50"
+          stroke="#8B8B8B"
+        />
+      </svg>
+    </div>
+  </div>
+  <div>
+    <label for="bpm">BPM:</label>
+    <input id="bpm" type="number" min="20" max="300" v-model.number="bpm" />
+  </div>
+
+  <button @click="togglePlay" v-if="!isPlaying"><BaseIcon name="play_arrow" /></button>
+  <button @click="togglePlay" v-else><BaseIcon name="pause" /></button>
+  <button v-show="availableSamples > activeSamples" @click="addRow(sequenceData)">add row</button>
+</template>
+```
+
+to [HitloopSequencer V3](https://github.com/GiovanniDw/HitLoop/blob/main/src/components/Versions/HitLoopSequencerV/HitloopSequencerV3.vue):
+
+```vue
+<template>
+  <div id="sequencer">
+    <TransitionGroup name="fade">
+      <div v-for="(row, index) in sequenceData" class="row" :key="index">
+        <SequenceItem>
+          <template v-slot:select>
+            <SampleSelect
+              v-model:url="row.url"
+              :selectedValue="row.url"
+              @update:="updateURL(row, $event)"
+              :item="row"
+              :sampleTypeList="sampleTypeList"
+              :sampleData="sampleData"
+            />
+          </template>
+          <template v-slot:arc>
+            <SequenceItemArc
+              :columns="columns"
+              :row="row"
+              :highlighted="highlighted"
+              @toggle-step="toggleStep"
+            />
+          </template>
+        </SequenceItem>
+      </div>
+    </TransitionGroup>
+    <button v-show="availableSamples > activeSamples" @click="addRow(sequenceData)">
+      <BaseIcon name="add" />
+    </button>
+  </div>
+  <div class="controlls">
+    <div>
+      <label for="bpm">BPM:</label>
+      <input id="bpm" type="number" min="20" max="300" v-model.number="bpm" />
+    </div>
+    <BaseButton v-if="!isPlaying" @click="togglePlay" icon="play_arrow" />
+    <BaseButton v-else @click="togglePlay" icon="pause" />
+  </div>
+</template>
+```
+
+
 
 ## Week 4
+
+#### T
+
+
 
 > June 19, 2023 → June 23, 2023 
 
