@@ -1,4 +1,3 @@
-# Reflectie Giovanni
 > Aan het eind van het project reflecteer je systematisch op je werk en het proces. 
  
 ## Vak-Rubics
