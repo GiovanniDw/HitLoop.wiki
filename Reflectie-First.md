@@ -5,3 +5,6 @@ Na 5 weken lang werken aan een opdracht voor een echte opdrachtgever was weer ee
 Ik heb super veel dingen geleerd over de framework Vue.js waar ik het meest trots op ben en het samenwerken met git in de code. Ook ben ik super trots op ons dat we met zijn tweeën een complex project samen goed hebben afgrond met een product waar we allebei trots op zijn!
 
 ## Reflectie Minor Web Design & Development
+Na een kleine halfjaar de minor te hebben gevolgd kan ik zeggen dat ik super veel code heb geschreven en daar heel veel van heb geleerd. De vakken waren interessant en speelde goed op elkaar samen zodat je elke keer jouw app kon uitbreiden met nieuwe informatie van de vakken. Ik had echter wel verwacht dat er meer aandacht aan Webdesign besteed zou worden. Tijdens deze minor was naar mijn gevoel namelijk 80% coderen. Ik had graag ook gezien dat er opdrachten waren je echt meer de tijd had om te focussen op bepaalde design technieken en processen.
+
+Maar over het algemeen met ik super blij dat ik deze minor heb mogen doen. Ook de begeleiding was top. Je kon elk docent goed bereiken en er was een aparte discord groep waar studenten elkaar konden helpen. 
