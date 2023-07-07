@@ -213,3 +213,156 @@ function getEndAngle(index) {
   stroke: var(--color-text)
 }
 ```
+Dit was dus niet gelukt omdat we zaten te stoeien met het optimaliseren en überhaupt verschillende ringen te krijgen. Dit heeft ons ook veel tijd gekost.
+
+## Week 4
+In deze week zijn we wat stappen terug gegaan omdat we vorige week helemaal vast zaten met wat we moesten en konden doen. Giovanni en ik hadden besloten om het concept van een step sequencer aan te houden maar dit uit te gaan breiden met het verbeteren/bewerken van de audio. Hiervoor hebben wij geluidseffecten toegevoegd zoals de reverb en volume.
+
+``` javascript
+watch(
+  () => props.volume,
+  (nVol) => {
+    console.log(`vol is: ${nVol}`)
+    if (vol) {
+      vol.set({ volume: nVol })
+    }
+  }
+)
+
+watch(
+  () => props.reverb,
+  (newRev) => {
+    console.log(newRev)
+
+    if (newRev > 0.001 && newRev !== 0 && newRev !== null) {
+      rev.set({ decay: newRev })
+      sampler.connect(rev)
+    } else {
+      sampler.disconnect(rev)
+    }
+  }
+)
+```
+
+``` vue
+<div class="input-group">
+  <label for="reverb">Reverb:</label>
+  <input
+    id="reverb"
+    type="range"
+    min="0"
+    max="10"
+    @change="$emit('update:reverb', $event.target.value)"
+    :value="reverb"
+    step="0.5"
+  />
+</div>
+<div class="input-group">
+  <label for="volume">Volume:</label>
+  <input
+    id="volume"
+    type="range"
+    min="-70"
+    max="0"
+    @input="$emit('update:volume', $event.target.value)"
+    :value="volume"
+    step="1"
+  />
+</div>
+```
+
+Ik heb ook een redesign gemaakt voor de Hitloop. 
+![hitloop](https://github-production-user-asset-6210df.s3.amazonaws.com/10939082/251167930-9b362a13-8e3a-48c4-87f3-ded5da6a67d7.png)
+
+We hebben met het design, de geluidseffecten per rij in modal gestopt zodat dit mooi overzichtelijk blijft. Tijdens ons feedback gesprek met de opdrachtgever, hebben wij hem verteld over de onze stappen en dat we een stapje terug hebben gedaan van de fancy animaties. Hij begreep gelukkig wel onze keuze en als vervanging vertelde hij dat hij dus blij was dat we gingen focussen op de geluidseffecten.
+
+## Week 5
+In deze week was het echt vooral het afronden van het project en alle laatste functionaliteiten die we nog willen verwerken, ook uitvoeren. Een belangrijke functie die we nog hebben toegevoegd is het random genereren van een sequence. Dit haalt de code uit een object met true's en falses. Met deze functie hoeft een gebruiker niet altijd zelf een sequence te maken maar kan hij zich geïnspireerd laten raken door een gegenereerde sequence.
+
+``` javascript
+const randomArrays = [
+    [
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false
+    ]
+  ]
+
+  const randomSequenceSteps = (id) => {
+    let randomIndex = Math.floor(Math.random() * randomArrays.length)
+
+    // Retrieve the random item from the array
+    let randomItem = randomArrays[randomIndex]
+    console.log('clicked')
+    return (sequenceData.value[id].steps = randomArrays[randomIndex])
+  }
+```
+
+Ook heb ik de UI wat verbeterd met duidelijkere titels en de iconen verbeterd. 
